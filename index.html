@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kuiz koordinasi dan gerak balas</title>
+<meta name="claude:search" content="Kuiz interaktif dwibahasa (Bahasa Melayu dan Inggeris) tentang koordinasi dan gerak balas dalam manusia. Pelajar menjawab lapan soalan objektif aneka pilihan dengan rajah, menerima maklum balas serta penerangan serta-merta, kemudian melihat markah dan mengulang soalan yang salah. Human nervous and endocrine coordination MCQ quiz, BioDrills Bab 12.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9d6,#2b1030);--ink:light-dark(#2d0f3a,#ffeaf0);--card:light-dark(#fff,#3d1a44);--deep:light-dark(#4a1a5e,#1c0821);--soft:light-dark(#5f4169,#dcb9d2);--line:light-dark(#cda6c4,#7b5183);--pick:light-dark(#4a1a5e,#ffc9d6);--onpick:light-dark(#fff,#2b1030);--ok:light-dark(#00704a,#5fe0a8);--okbg:light-dark(#d5f5e5,#12432f);--no:light-dark(#b3132f,#ff9aa8);--nobg:light-dark(#ffe1e3,#5a1526)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--deep);color:#fff}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+h1,h2,b.l,.big{font-family:Grandstander,"Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:32px;margin:0;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{width:44px;height:44px;border-radius:50%;border:2px solid #b48bc2;background:none;color:#fff;font:700 16px "Atkinson Hyperlegible",sans-serif;cursor:pointer;padding:0}
+nav button.ok{background:#5fe0a8;border-color:#5fe0a8;color:#0c2b1e}
+nav button.no{background:#ff9aa8;border-color:#ff9aa8;color:#3d0712}
+nav button[aria-current]{outline:3px solid #fff;outline-offset:-7px}
+nav button.ok[aria-current],nav button.no[aria-current]{outline-color:#2d0f3a}
+main{padding-block:28px 48px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:0;text-wrap:balance}
+h2:focus{outline:0}
+i{color:var(--soft)}
+.en{margin:6px 0 0;font-style:italic;color:var(--soft)}
+.st{margin:0 0 14px}.st p{margin:0;max-width:68ch}
+.fig{background:#fff;color:#2d0f3a;border-radius:18px;padding:16px;margin:0;display:grid;place-items:center;align-content:center}
+.fig img{width:100%;max-width:520px;height:auto;display:block}
+.cols{display:grid;gap:20px;margin-top:20px}
+.cols.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.ops{display:grid;gap:10px;align-content:start}
+.ops.pic{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.op{display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:64px;padding:10px 14px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;font:inherit;line-height:1.35;cursor:pointer}
+.op span{flex:1}.op i{display:block}
+.op b.l{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pick);color:var(--onpick);font-size:20px;padding-top:3px}
+.op img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;padding:8px;display:block}
+.op em{display:block;font-style:normal;font-weight:700}
+@media(hover:hover){.op:not(:disabled):hover{border-color:var(--pick)}}
+.op:disabled{cursor:default;opacity:1}
+.op.ok{border-color:var(--ok);background:var(--okbg)}.op.ok em{color:var(--ok)}
+.op.no{border-color:var(--no);background:var(--nobg)}.op.no em{color:var(--no)}
+button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+header button:focus-visible{outline-color:#fff}
+.box{border:2px solid var(--ink);padding:12px 14px;border-radius:6px}
+#fb{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--okbg)}#fb.no{background:var(--nobg)}
+#fb p{margin:4px 0 0;max-width:70ch}#fb strong{font-size:19px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--pick);background:none;color:var(--ink);font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.btn.p{background:var(--pick);color:var(--onpick)}
+.fig table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35;text-align:center}.fig th,.fig td{border:1px solid #2d0f3a;padding:6px 4px}.fig th:empty{border:0}.fig table i{display:block;color:#5f4169;font-weight:400}@media(max-width:480px){.fig:has(table){padding:10px 8px}.fig table{font-size:13px}}
+.ops.wide .op img{height:auto}sub{line-height:0}@media(max-width:480px){.ops.wide .op{flex-direction:column;align-items:stretch;gap:8px;padding:10px}.ops.wide .op img{padding:4px}}
+.st p:not(.en) i,#fb i{color:inherit}.st a{color:inherit}
+.fig{gap:14px}.fig .sm{max-width:280px}sup{line-height:0}
+.op em.sp{display:inline;font-style:italic;font-weight:400;color:inherit}
+.big{font-size:clamp(84px,18vw,150px);font-weight:800;margin:0}
+.rev{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rev button{height:100%}
+@media(max-width:480px){.op img{height:140px}.ops.pic{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.pic .op{flex-direction:column;align-items:stretch;padding:10px}.ops.pic .op b.l{align-self:start}}
+</style></head><body>
+<header><div class="w"><h1>Kuiz koordinasi dan gerak balas</h1><nav id="nav" aria-label="Soalan"></nav></div></header>
+<main class="w">
+<section id="quiz"><div id="q"></div><div id="fb" role="status" hidden></div>
+<div class="act"><button class="btn" id="prev">Sebelum</button><button class="btn p" id="next">Seterusnya</button></div></section>
+<section id="res" hidden></section>
+</main>
+<script>
+{
+const Q=[
+{s:'Rajah 10 merupakan suatu neuron eferen.',se:'Diagram 10 shows an efferent neurone.',q:'Antara struktur berlabel A, B, C dan D, yang manakah memancarkan impuls ke sel otot?',e:'Which of the structures labelled A, B, C and D transmits the impulse to the muscle cell?',img:'q1',alt:'Neuron eferen. A menunjuk ke cabang halus pada badan sel, B ke pangkal akson, C ke salut di sekeliling akson dan D ke hujung akson yang bercabang',o:[['Struktur A','Structure A'],['Struktur B','Structure B'],['Struktur C','Structure C'],['Struktur D','Structure D']],k:3,
+ x:'D ialah hujung akson. Impuls bergerak dari badan sel di sepanjang akson hingga ke terminal akson, lalu dipancarkan ke sel otot melalui sinaps. A ialah dendrit, yang menerima impuls, dan C ialah salut mielin, yang menebat akson.'},
+{s:'Rajah 7 menunjukkan satu neuron.',se:'Diagram 7 shows a neurone.',q:'Apakah M?',e:'What is M?',img:'q2',alt:'Neuron dengan badan sel bercabang di kiri dan akson panjang bersalut mielin. Garis label M menunjuk ke gentian panjang selepas salut mielin yang terakhir',o:[['Akson','Axon'],['Dendrit','Dendrite'],['Badan sel','Cell body'],['Nodus Ranvier','Node of Ranvier']],k:0,
+ x:'M ialah akson, iaitu gentian panjang yang membawa impuls keluar dari badan sel. Dendrit ialah cabang pendek yang membawa impuls ke badan sel. Nodus Ranvier pula ialah ruang pada akson yang tidak disaluti mielin.'},
+{q:'Antara yang berikut, pernyataan yang manakah <b>betul</b> tentang kepentingan saraf tunjang?',e:'Which of the following statements is correct about the importance of the spinal cord?',box:['I. Memelihara keseimbangan badan dan koordinasi<br>II. Menghubungkan otak dengan sistem saraf periferi<br>III. Mengawal tindakan refleks<br>IV. Mengkoordinasi homeostasis','I. Maintain body balance and coordination<br>II. Connect the brain with the peripheral nervous system<br>III. Control reflex action<br>IV. Coordinate homeostasis'],o:[['I dan II','I and II'],['I dan IV','I and IV'],['II dan III','II and III'],['III dan IV','III and IV']],k:2,
+ x:'Saraf tunjang menghubungkan otak dengan sistem saraf periferi (II) dan mengawal tindakan refleks (III). Keseimbangan badan dan koordinasi (I) dikawal oleh serebelum, manakala homeostasis (IV) dikoordinasi oleh hipotalamus.'},
+{s:'Rajah 7 menunjukkan struktur satu jenis neuron.',se:'Diagram 7 shows the structure of one type of neuron.',q:'Apakah fungsi neuron yang ditunjukkan dalam Rajah 7?',e:'What is the function of the neuron shown in Diagram 7?',img:'q4',alt:'Neuron dengan badan sel bulat yang terletak di sisi, di tengah-tengah gentian saraf bersalut mielin',o:[['Menghantar impuls saraf dari neuron deria ke neuron motor','Transmits nerve impulses from the sensory neuron to the motor neuron'],['Membawa impuls saraf dari sistem saraf pusat ke efektor','Carries nerve impulses from the central nervous system to the effectors'],['Membawa impuls saraf dari reseptor ke sistem saraf pusat','Carries nerve impulses from the receptors to the central nervous system'],['Menghubungkan neuron deria ke neuron motor','Links the sensory neuron to the motor neuron']],k:2,
+ x:'Rajah menunjukkan neuron aferen (neuron deria), kerana badan selnya terletak di sisi gentian saraf. Neuron ini membawa impuls dari reseptor ke sistem saraf pusat. Pilihan A dan D ialah fungsi neuron perantaraan, dan B ialah fungsi neuron eferen (neuron motor).'},
+{s:'Rajah 12 menunjukkan keratan rentas sinaps.',se:'Diagram 12 shows the cross section of a synapse.',q:'Apakah K?',e:'What is K?',img:'q5',sm:1,alt:'Sinaps dengan bonggol sinaps di atas. Garis label K menunjuk ke titik-titik kecil dalam celah sinaps',o:[['Protein reseptor','Receptor protein'],['Vesikel sinaps','Synaptic vesicle'],['Neurotransmiter','Neurotransmitter']],k:2,
+ x:'K menunjuk ke titik-titik kecil dalam celah sinaps, iaitu neurotransmiter. Bahan kimia ini dibebaskan oleh vesikel sinaps, meresap merentas celah sinaps dan bergabung dengan protein reseptor pada membran neuron berikutnya.'},
+{q:'Antara hormon berikut, yang manakah dipadankan dengan fungsinya yang betul?',e:'Which of the following hormones is matched to its function correctly?',o:[
+ ['Hormon: Aldosteron<br>Fungsi: Meningkatkan penyerapan semula garam mineral di ginjal','Hormone: Aldosterone<br>Function: Increases the reabsorption of salts in kidneys'],
+ ['Hormon: Insulin<br>Fungsi: Menggalakkan penukaran glikogen kepada glukosa','Hormone: Insulin<br>Function: Promotes the conversion of glycogen to glucose'],
+ ['Hormon: Tiroksina<br>Fungsi: Mengawal atur pertumbuhan dan sintesis protein','Hormone: Thyroxine<br>Function: Regulates growth and protein synthesis']],k:0,
+ x:'Aldosteron dari korteks adrenal meningkatkan penyerapan semula garam mineral di ginjal. Insulin menggalakkan penukaran glukosa kepada glikogen, iaitu sebaliknya. Tiroksina terutamanya mengawal kadar metabolisme, manakala pertumbuhan dan sintesis protein dirangsang oleh hormon pertumbuhan.'},
+{s:'Seorang budak lelaki berhadapan dengan seekor ular ketika sedang bermain di taman permainan.',se:'A boy encountered a snake while playing in the playground.',q:'Apakah gerak balas badannya dalam situasi tersebut?',e:'What is his body response in this situation?',box:['I. Mengurangkan rembesan adrenalina<br>II. Menambahkan rembesan adrenalina<br>III. Meningkatkan pertukaran glukosa kepada glikogen<br>IV. Meningkatkan pertukaran glikogen kepada glukosa','I. Decreases the secretion of adrenaline<br>II. Increases the secretion of adrenaline<br>III. Increases the conversion of glucose into glycogen<br>IV. Increases the conversion of glycogen into glucose'],o:[['I dan II','I and II'],['I dan III','I and III'],['II dan IV','II and IV'],['III dan IV','III and IV']],k:2,
+ x:'Dalam situasi cemas, kelenjar adrenal merembeskan lebih banyak adrenalina (II). Adrenalina menggalakkan pertukaran glikogen kepada glukosa (IV), supaya otot mendapat lebih banyak tenaga untuk melawan atau melarikan diri.'},
+{s:'Encik M mengalami kecederaan pada lobus posterior kelenjar pituitarinya. Doktor telah memberi nasihat kepada Encik M disebabkan kecederaan tersebut.',se:'Mr. M suffered an injury at the posterior lobe of his pituitary gland. The doctor has given advice to Mr. M due to the injury.',q:'Antara yang berikut, yang manakah mungkin merupakan nasihat doktor tersebut?',e:'Which of the following is most probably the advice of the doctor?',o:[['Menggalakkan makan makanan laut','Encourage eating seafood'],['Minum air yang mencukupi setiap hari','Drink enough water every day'],['Mendapatkan suntikan hormon pertumbuhan','Getting growth hormone injections'],['Mengurangkan pengambilan karbohidrat dalam makanan','Reduce the intake of carbohydrates in food']],k:1,
+ x:'Lobus posterior kelenjar pituitari merembeskan hormon antidiuresis (ADH). Apabila ADH berkurang, kurang air diserap semula di ginjal dan air kencing menjadi banyak serta cair, jadi Encik M perlu minum air yang mencukupi. Hormon pertumbuhan pula dirembeskan oleh lobus anterior.'}];
+const L='ABCD',$=i=>document.getElementById(i),KEY='kuiz-koordinasi-1';
+let s={a:Array(Q.length).fill(null),i:0,r:false};
+const good=d=>d&&Array.isArray(d.a)&&d.a.length===Q.length&&Q[d.i];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
+const left=()=>s.a.findIndex(v=>v===null);
+function draw(focus){
+ const done=left()<0;
+ $('nav').innerHTML=Q.map((q,n)=>{const v=s.a[n],c=v===null?'':v===q.k?'ok':'no';return `<button class="${c}" data-n="${n}" aria-label="Soalan ${n+1}${c?c==='ok'?', betul':', salah':''}"${!s.r&&n===s.i?' aria-current="true"':''}>${n+1}</button>`}).join('');
+ $('quiz').hidden=s.r;$('res').hidden=!s.r;
+ if(s.r)result();else{
+ const q=Q[s.i],v=s.a[s.i],tb=q.tab?`<table>${q.tab.map((r,i)=>`<tr>${r.map((c,j)=>{const g=i&&j?'td':'th',h=Array.isArray(c)?`${c[0]}<i lang="en">${c[1]}</i>`:c;return `<${g}>${h}</${g}>`}).join('')}</tr>`).join('')}</table>`:'',fig=q.img||tb?`<div class="fig">${q.img?`<img src="img/${q.img}.png" alt="${q.alt}"${q.sm?' class="sm"':''}>`:''}${tb}</div>`:'';
+ const ops=q.o.map((o,n)=>{const c=v===null?'':n===q.k?'ok':n===v?'no':'';
+  return `<button class="op ${c}" data-o="${n}"${v===null?'':' disabled'}><b class="l">${L[n]}</b><span>${q.pic?`<img src="img/${o}.png" alt="Rajah ${L[n]}">`:`${o[0]}<i lang="en">${o[1]}</i>`}${c?`<em>${c==='ok'?'Jawapan betul':'Pilihan anda'}</em>`:''}</span></button>`}).join('');
+ $('q').innerHTML=(q.s?`<div class="st"><p>${q.s}</p><p class="en" lang="en">${q.se}</p></div>`:'')+(q.box?`<div class="st box"><p>${q.box[0]}</p><p class="en" lang="en">${q.box[1]}</p></div>`:'')+`<h2 tabindex="-1">${s.i+1}. ${q.q}</h2><p class="en" lang="en">${q.e}</p><div class="cols ${fig?'two':''}">${fig}<div class="ops ${q.wide?'wide':q.pic?'pic':''}">${ops}</div></div>`;
+ const f=$('fb');f.hidden=v===null;f.className=v===q.k?'':'no';
+ f.innerHTML=v===null?'':`<strong>${v===q.k?'Betul!':`Belum tepat. Jawapannya ${L[q.k]}.`}</strong><p>${q.x}</p>`;
+ $('prev').hidden=s.i===0;
+ $('next').textContent=done?(s.i===Q.length-1||v!==null&&!s.seen?'Lihat markah':'Seterusnya'):v===null?'Langkau':'Seterusnya';
+ }
+ if(focus){scrollTo(0,0);(s.r?$('res'):$('q')).querySelector('h2').focus({preventScroll:true})}
+ save();
+}
+function result(){
+ const n=s.a.filter((v,i)=>v===Q[i].k).length,p=Math.round(n/Q.length*100);
+ $('res').innerHTML=`<p class="big">${n}/${Q.length}</p><h2 tabindex="-1">${n===Q.length?'Semua betul. Syabas!':p>=75?'Bagus! Sedikit lagi untuk markah penuh.':p>=50?'Separuh jalan. Ulang soalan yang salah.':'Baca semula penerangan, kemudian cuba lagi.'}</h2><p>Markah anda ${p}%.</p><div class="act">${n<Q.length?'<button class="btn p" id="wrong">Ulang soalan yang salah</button>':''}<button class="btn" id="again">Mula semula</button></div><ul class="rev">${Q.map((q,i)=>{const ok=s.a[i]===q.k;return `<li><button class="op ${ok?'ok':'no'}" data-n="${i}"><b class="l">${i+1}</b><span>${q.q}<em>${ok?`Betul: ${L[q.k]}`:`Anda pilih ${L[s.a[i]]}, jawapan ${L[q.k]}`}</em></span></button></li>`}).join('')}</ul>`;
+}
+function pick(n){if(s.r||s.a[s.i]!==null||!Q[s.i].o[n])return;s.a[s.i]=n;if(left()<0)s.seen=false;draw();$('next').focus({preventScroll:true});$('fb').scrollIntoView({block:'nearest'})}
+function go(n){s.i=n;s.r=false;draw(true)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o)pick(+b.dataset.o);
+ else if(b.dataset.n)go(+b.dataset.n);
+ else if(b.id==='prev')go(s.i-1);
+ else if(b.id==='next'){
+  if(left()<0){if(!s.seen||s.i===Q.length-1){s.seen=true;s.r=true;draw(true)}else go(s.i+1)}
+  else{let n=s.i;do n=(n+1)%Q.length;while(s.a[n]!==null);go(n)}
+ }
+ else if(b.id==='wrong'){s.a=s.a.map((v,i)=>v===Q[i].k?v:null);go(left())}
+ else if(b.id==='again'){s.a=s.a.map(()=>null);go(0)}
+});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.key.length!==1)return;const n=L.indexOf(e.key.toUpperCase());if(n>=0)pick(n)});
+const start=d=>{if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch{d=null}}if(good(d))s=d;if(s.r&&left()>=0)s.r=false;draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
